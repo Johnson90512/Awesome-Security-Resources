@@ -149,6 +149,7 @@ Name | Description
 [Online Traceroute](https://hackertarget.com/online-traceroute/) | Online Traceroute using MTR.
 [WhatsMyName](https://whatsmyname.app/) | Tool that allows you to enumerate usernames across many websites.
 [Yandex](https://yandex.com/images/) | Reverse image search.
+[UserSearch](https://usersearch.com/) | Username, email and phone searches with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 
 ### Practice Sites
 
